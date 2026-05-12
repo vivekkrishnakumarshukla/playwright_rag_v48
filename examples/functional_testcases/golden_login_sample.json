@@ -1,0 +1,50 @@
+[
+  {
+    "step_id": "STEP_001",
+    "input_step": "Open the application URL",
+    "expected_page": "LoginPage",
+    "expected_method": "open",
+    "expected_call": "await loginPage.open(process.env.BASE_URL || '/');",
+    "expected_locator_key": ""
+  },
+  {
+    "step_id": "STEP_002",
+    "input_step": "Enter username as 'standard_user'",
+    "expected_page": "LoginPage",
+    "expected_method": "enterUsername",
+    "expected_call": "await loginPage.enterUsername('standard_user');",
+    "expected_locator_key": "userNameInput"
+  },
+  {
+    "step_id": "STEP_003",
+    "input_step": "Enter password as 'secret_sauce'",
+    "expected_page": "LoginPage",
+    "expected_method": "enterPassword",
+    "expected_call": "await loginPage.enterPassword('secret_sauce');",
+    "expected_locator_key": "passwordInput"
+  },
+  {
+    "step_id": "STEP_004",
+    "input_step": "Click Login button",
+    "expected_page": "LoginPage",
+    "expected_method": "clickLoginButton",
+    "expected_call": "await loginPage.clickLoginButton();",
+    "expected_locator_key": "loginButton"
+  },
+  {
+    "step_id": "STEP_005",
+    "input_step": "Verify the page title as 'Swag Labs'",
+    "expected_page": "DashboardPage",
+    "expected_method": "verifyDashboardPageTitle",
+    "expected_call": "await dashboardPage.verifyDashboardPageTitle('Swag Labs');",
+    "expected_locator_key": "titleDashboardTitleLocator"
+  },
+  {
+    "step_id": "STEP_006",
+    "input_step": "Verify the Products label on the page as 'Products'",
+    "expected_page": "DashboardPage",
+    "expected_method": "verifyProductsLabel",
+    "expected_call": "await dashboardPage.verifyProductsLabel('Products');",
+    "expected_locator_key": "productsLabel"
+  }
+]
